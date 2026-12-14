@@ -1,0 +1,5 @@
+# Yuklenen paketleri takip etme
+node_modules/
+
+# Ortam degiskenlerini takip etme
+.env
